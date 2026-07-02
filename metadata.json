@@ -1,0 +1,6 @@
+{
+  "name": "North End Group Order",
+  "description": "Collaborative group ordering application for North End Coffee Roasters",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
